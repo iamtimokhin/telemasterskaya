@@ -1,19 +1,19 @@
 {
   "files": {
     "main.css": "/static/css/main.e6c13ad2.css",
-    "main.js": "/static/js/main.5eb112c3.js",
-    "static/js/453.bc7c52b7.chunk.js": "/static/js/453.bc7c52b7.chunk.js",
+    "main.js": "/static/js/main.17ad0cf0.js",
+    "static/js/453.64e40eab.chunk.js": "/static/js/453.64e40eab.chunk.js",
     "static/media/PhilippTimokhin.jpg": "/static/media/PhilippTimokhin.5e3a03b13265f710c181.jpg",
     "static/media/Yaroslav_Nikolaevich.png": "/static/media/Yaroslav_Nikolaevich.ea224cfd2eb8315c7647.png",
     "static/media/Korifey.png": "/static/media/Korifey.bcf4d48b74154a8fedce.png",
     "index.html": "/index.html",
     "static/media/verify.svg": "/static/media/verify.b9d2d9ae73e9d4b6feb453df0ec73424.svg",
     "main.e6c13ad2.css.map": "/static/css/main.e6c13ad2.css.map",
-    "main.5eb112c3.js.map": "/static/js/main.5eb112c3.js.map",
-    "453.bc7c52b7.chunk.js.map": "/static/js/453.bc7c52b7.chunk.js.map"
+    "main.17ad0cf0.js.map": "/static/js/main.17ad0cf0.js.map",
+    "453.64e40eab.chunk.js.map": "/static/js/453.64e40eab.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.e6c13ad2.css",
-    "static/js/main.5eb112c3.js"
+    "static/js/main.17ad0cf0.js"
   ]
 }
